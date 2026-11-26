@@ -57,6 +57,7 @@ DeterminateSystems/determinate
 free-explorers/veshell
 fzakaria/nixpkgs-multiverse
 gmodena/nix-flatpak
+Jovian-Experiments/Jovian-NixOS
 manic-systems/rom
 Mexit/MultiOS-USB
 nab138/iloader
