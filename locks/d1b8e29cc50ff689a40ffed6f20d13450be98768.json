@@ -3,21 +3,22 @@
     "cc-switch-x86_64": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-vzRDZyTV1KXvyfi6dS+ydZ+4FtLJtwFzk8LLeMsV90M=",
+        "narHash": "sha256-jiEs/jDyuOh3qv+M/hXR+zjPx31yO5ViS7iHaXxjPc0=",
         "type": "file",
-        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.31/CC-Switch-v4.0.31-Linux-x86_64.deb"
+        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-Linux-x86_64.deb"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.31/CC-Switch-v4.0.31-Linux-x86_64.deb"
+        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-Linux-x86_64.deb"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1794495034,
+        "lastModified": 1795926646,
+        "narHash": "sha256-dWGDjjYTf48022O6ABGHb724GG7S3qDf/BiYEHSw5lU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "2074cc672349f14240fb7ea90d509e0b643e9dd4",
+        "rev": "ebe7efa7572dcf8cac6afe2bba35317d69a76aa6",
         "type": "github"
       },
       "original": {
