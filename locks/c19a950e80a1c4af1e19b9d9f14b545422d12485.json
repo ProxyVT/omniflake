@@ -15,6 +15,42 @@
         "type": "github"
       }
     },
+    "dither-accounts": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795213277,
+        "narHash": "sha256-IN9tnBjXvim//FOxjvEb6lAWP67ZWdWqkCU3mN/coNU=",
+        "owner": "libdither",
+        "repo": "dither-accounts",
+        "rev": "2f8f0f2772a181921a67641577ada546cbb46537",
+        "type": "github"
+      },
+      "original": {
+        "owner": "libdither",
+        "repo": "dither-accounts",
+        "type": "github"
+      }
+    },
+    "dither-chat": {
+      "inputs": {
+        "nixpkgs": [
+          "latest"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795217952,
+        "narHash": "sha256-254wQTSpzNg4u+Kz+ZeASi7I3SCPX/edvW3YkVTG4Qg=",
+        "owner": "libdither",
+        "repo": "dither-chat",
+        "rev": "764d10eed1a1a7daf2a323bd853c656c18c7bdd6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "libdither",
+        "repo": "dither-chat",
+        "type": "github"
+      }
+    },
     "drainhound": {
       "inputs": {
         "nixpkgs": "nixpkgs"
@@ -188,6 +224,46 @@
         "type": "github"
       }
     },
+    "japanese-weave": {
+      "inputs": {
+        "nixpkgs": [
+          "latest"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795204770,
+        "narHash": "sha256-aO5JCjBhFrirrsx6qu9WIPjJ63EtFv3IF/kPO1XeLmc=",
+        "owner": "zyansheep",
+        "repo": "japanese-weave",
+        "rev": "7d6a936df5a56a44c1df45d2bddbd80143f16eb6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "zyansheep",
+        "repo": "japanese-weave",
+        "type": "github"
+      }
+    },
+    "kaomoji-picker": {
+      "inputs": {
+        "nixpkgs": [
+          "latest"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795805506,
+        "narHash": "sha256-BYM+VSF7h1lN2Du6Y2YwskO+Z8XTVCwKL2oWc9YhPdc=",
+        "owner": "zyansheep",
+        "repo": "kaomoji-picker",
+        "rev": "7691cea2d671e576321196d3d9f7d9ee152794cb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "zyansheep",
+        "repo": "kaomoji-picker",
+        "type": "github"
+      }
+    },
     "lanzaboote": {
       "inputs": {
         "crane": "crane",
@@ -213,21 +289,18 @@
       }
     },
     "latest": {
-      "inputs": {
-        "nixpkgs": "nixpkgs_4"
-      },
       "locked": {
-        "lastModified": 1791744896,
-        "narHash": "sha256-BjPSf0HWHiJEZmzC6ml3cN/GVHuEhNTqEkho0xsgsGc=",
-        "owner": "numtide",
-        "repo": "nixpkgs-unfree",
-        "rev": "accc1f937187d1bf7a74609e8c0a784f579b5dd5",
+        "lastModified": 1795234589,
+        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
         "type": "github"
       },
       "original": {
-        "owner": "numtide",
+        "owner": "nixos",
         "ref": "nixos-unstable",
-        "repo": "nixpkgs-unfree",
+        "repo": "nixpkgs",
         "type": "github"
       }
     },
@@ -269,7 +342,7 @@
     },
     "nixos-hardware": {
       "inputs": {
-        "nixpkgs": "nixpkgs_5"
+        "nixpkgs": "nixpkgs_4"
       },
       "locked": {
         "lastModified": 1792697326,
@@ -365,20 +438,6 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1791594108,
-        "narHash": "sha256-XK4KceonkwD8LuMAt/vNrz982mXJM5jeHAxMwsUXXAQ=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "6510408d147d8c5e6d76043e899e9251756f6a75",
-        "type": "github"
-      },
-      "original": {
-        "id": "nixpkgs",
-        "type": "indirect"
-      }
-    },
-    "nixpkgs_5": {
-      "locked": {
         "lastModified": 1789546076,
         "narHash": "sha256-vWkSk5bbfTqdtMoSgD9FshACO8JCvXTFi+3cqEp0mH0=",
         "rev": "b1b875982b17dabde9b4a37f3e229e74913e6db3",
@@ -390,7 +449,7 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
       }
     },
-    "nixpkgs_6": {
+    "nixpkgs_5": {
       "locked": {
         "lastModified": 1792615934,
         "narHash": "sha256-MlvRfa1O5Cqc2/a+gG+l9TSuowEoCKCmrJ1d9oAVm0I=",
@@ -431,17 +490,21 @@
     },
     "root": {
       "inputs": {
+        "dither-accounts": "dither-accounts",
+        "dither-chat": "dither-chat",
         "drainhound": "drainhound",
         "flake-parts": "flake-parts",
         "haumea": "haumea",
         "home": "home",
         "home-unstable": "home-unstable",
         "impermanence": "impermanence",
+        "japanese-weave": "japanese-weave",
+        "kaomoji-picker": "kaomoji-picker",
         "lanzaboote": "lanzaboote",
         "latest": "latest",
         "nixos-generators": "nixos-generators",
         "nixos-hardware": "nixos-hardware",
-        "nixpkgs": "nixpkgs_6",
+        "nixpkgs": "nixpkgs_5",
         "nixpkgs-zotero": "nixpkgs-zotero",
         "stable": [
           "nixpkgs"
@@ -477,11 +540,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794515977,
-        "narHash": "sha256-zrhb9kto2kTkf1V6GhkW1oNfuVxaTDWCVKEEjaqQUio=",
+        "lastModified": 1795219206,
+        "narHash": "sha256-69FZgp2vv+pDv7hFsamDXNJVSzexYp02KIN0QFf8Wsc=",
         "owner": "zyansheep",
         "repo": "UpdateManager",
-        "rev": "ac2b63def175b7e46a91d86890470ba0f6ce771e",
+        "rev": "6543d53bb67ba9fc9d1fb1a8bce6a2a0d8896c13",
         "type": "github"
       },
       "original": {
