@@ -1,0 +1,124 @@
+{
+  "nodes": {
+    "chatgpt-desktop": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797186230,
+        "narHash": "sha256-qrGgji8h1MS+9N1kBrK6h1S2NBWiArHO8/ALuC+ZCxw=",
+        "owner": "B-Shinchan",
+        "repo": "chatgpt-desktop-nixos",
+        "rev": "e06ce13ec600b6f899d5ce5c3658d356da05139a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "B-Shinchan",
+        "repo": "chatgpt-desktop-nixos",
+        "type": "github"
+      }
+    },
+    "claude-desktop": {
+      "inputs": {
+        "flake-parts": "flake-parts",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797383239,
+        "narHash": "sha256-8QEz8fbutvfdLEfqpsjlfSDfqv5A4yh3mQvQzBxGjtg=",
+        "owner": "aaddrick",
+        "repo": "claude-desktop-debian",
+        "rev": "1cdf33946b6ab14ed26707d8029d0d4d7458c4f6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "aaddrick",
+        "repo": "claude-desktop-debian",
+        "type": "github"
+      }
+    },
+    "epic-games-launcher": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796240226,
+        "narHash": "sha256-jVw5ByU9Fa8NwatzCKmW2LyoFSdMLL7gEiB7ymJrn0U=",
+        "owner": "kjetteren",
+        "repo": "epic-games-launcher-flake",
+        "rev": "d5905b2134660f2de10aeea4dca09719a118c587",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kjetteren",
+        "repo": "epic-games-launcher-flake",
+        "type": "github"
+      }
+    },
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib"
+      },
+      "locked": {
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797189117,
+        "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib": {
+      "locked": {
+        "lastModified": 1795928076,
+        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "chatgpt-desktop": "chatgpt-desktop",
+        "claude-desktop": "claude-desktop",
+        "epic-games-launcher": "epic-games-launcher",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
