@@ -2,20 +2,20 @@
  "baseUrl": "https://github.com/ProxyVT/omniflake/releases/download",
  "files": {
   "candidates.jsonl": {
-   "narHash": "sha256-4A6Z36F3/sXanBRp++8KsGgQEJ1+F1sIluFFvlMzqdg=",
-   "tag": "data-20261225"
+   "narHash": "sha256-PJAzuQ/Frq+shJThtd4NqPEKrRusrpIFHGGiZgeHKl4=",
+   "tag": "data-20261226"
   },
   "pins.jsonl": {
-   "narHash": "sha256-wieM9KVbaTGNNTcJ2W3o4bEUbVgeVKiRr9OyIaZyGg8=",
-   "tag": "data-20261225"
+   "narHash": "sha256-4qyf+WR6zdZEh94L+TyD3X892/1jiSBLJoWWCAdegog=",
+   "tag": "data-20261226"
   },
   "rejects.jsonl": {
-   "narHash": "sha256-LsAKyHK5SKw8JBmqOq9uihGJ8YAuWyxuRULP2sNPsrM=",
-   "tag": "data-20261225"
+   "narHash": "sha256-bFNETqEt0qXc96kESnVV0qr37CSvWlcO0CtkW9YocmI=",
+   "tag": "data-20261226"
   },
   "resolved.jsonl": {
-   "narHash": "sha256-wUcxJ5b5hiwIsdhrCAqy3PyqPjTQG/NuO5RWvTYjr4k=",
-   "tag": "data-20261225"
+   "narHash": "sha256-RhCsvGyWpJd+JvncWNCwTev6UwbVZcoU5QoyX4gCa64=",
+   "tag": "data-20261226"
   }
  },
  "version": 1
